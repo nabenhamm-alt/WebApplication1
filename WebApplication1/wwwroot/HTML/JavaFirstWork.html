@@ -1,0 +1,111 @@
+﻿
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+
+    <script type="text/javascript">
+
+//Q1
+window.alert("ברוכים הבאים לקורס JAVASCRIPT");
+alert("בדיקת קריאה");
+window.status = "ברוכים הבאים";
+
+var a, b, c;
+a = prompt("הקש מספר");
+b = prompt("הקש מספר");
+c = prompt("הקש מספר");
+
+window.alert("המספרים שנקלטו הם:\n" + a + "\n" + b + "\n" + c);
+
+
+//Q2
+document.write("Hello <br />");
+document.body.style.backgroundColor = "pink";
+document.write("מסמך זה נוצר בעזרת");
+document.write("<br />Javascript");
+
+
+//Q3
+var n1, n2;
+n1 = window.prompt("Enter first number");
+n2 = window.prompt("Enter second number");
+
+if (parseInt(n1) > parseInt(n2))
+{
+            alert(parseInt(n1) + parseInt(n2));
+}
+else
+{
+            alert(parseInt(n1) * parseInt(n2));
+}
+
+
+//Q4
+var firstName, lastName, age;
+firstName = window.prompt("Enter first name");
+lastName = window.prompt("Enter last name");
+age = window.prompt("Enter age");
+
+document.write("<br><br>");
+document.write("שלום " + firstName + " " + lastName + "!<br>");
+document.write("שנת הלידה שלך היא: " + (2026 - parseInt(age)));
+
+
+//Q5
+var num;
+num = window.prompt("Enter a number");
+
+document.write("<br><br>");
+
+if (parseInt(num) < 10)
+{
+            document.write("המספר הוא בן 1 ספרות");
+}
+else if (parseInt(num) < 100)
+{
+            document.write("המספר הוא בן 2 ספרות");
+}
+else if (parseInt(num) < 1000)
+{
+            document.write("המספר הוא בן 3 ספרות");
+}
+else
+{
+            document.write("המספר הוא בן 4 ספרות");
+}
+
+
+//Q6
+var fName, lName, userAge, address;
+fName = window.prompt("Enter first name");
+lName = window.prompt("Enter last name");
+userAge = window.prompt("Enter age");
+address = window.prompt("Enter address");
+
+document.write("<br><br>");
+document.write("<table border='1'>");
+
+document.write("<tr>");
+document.write("<td style='background-color:lightblue'>שם פרטי</td>");
+document.write("<td style='background-color:lightgreen'>שם משפחה</td>");
+document.write("<td style='background-color:yellow'>גיל</td>");
+document.write("<td style='background-color:pink'>כתובת</td>");
+document.write("</tr>");
+
+document.write("<tr>");
+document.write("<td style='background-color:lightblue'>" + fName + "</td>");
+document.write("<td style='background-color:lightgreen'>" + lName + "</td>");
+document.write("<td style='background-color:yellow'>" + userAge + "</td>");
+document.write("<td style='background-color:pink'>" + address + "</td>");
+document.write("</tr>");
+
+document.write("</table>");
+
+    </script>
+
+</body>
+</html>
