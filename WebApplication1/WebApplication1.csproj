@@ -7,13 +7,16 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Content Include="C:\Users\user\Downloads\HtmlTables.html" Link="HtmlTables.html" />
-    <Content Include="C:\Users\user\Downloads\JavaFirstWork.html" Link="JavaFirstWork.html" />
-    <Content Include="C:\Users\user\Downloads\Njava.html" Link="Njava.html" />
+    <Compile Remove="wwwroot\image\**" />
+    <Content Remove="wwwroot\image\**" />
+    <EmbeddedResource Remove="wwwroot\image\**" />
+    <None Remove="wwwroot\image\**" />
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="wwwroot\image\" />
+    <Content Include="C:\Users\user\Downloads\HtmlTables.html" Link="HtmlTables.html" />
+    <Content Include="C:\Users\user\Downloads\JavaFirstWork.html" Link="JavaFirstWork.html" />
+    <Content Include="C:\Users\user\Downloads\Njava.html" Link="Njava.html" />
   </ItemGroup>
 
 </Project>
