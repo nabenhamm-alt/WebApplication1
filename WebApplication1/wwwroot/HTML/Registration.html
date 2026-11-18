@@ -1,0 +1,118 @@
+﻿
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration</title>
+</head>
+<body>
+
+    <table border="1" width="100%">
+        <tr>
+            <td><a href="#">על הפרויקט</a></td>
+            <td><a href="#">אודות</a></td>
+            <td><a href="#">תקנון</a></td>
+            <td><a href="#">צור קשר</a></td>
+            <td colspan="2" align="center"><strong>LOGO</strong></td>
+        </tr>
+        <tr>
+            <td colspan="6" align="center" bgcolor="#e6f0ff">
+                <h2>דף הרשמה</h2>
+            </td>
+        </tr>
+    </table>
+
+    <br />
+
+
+    <form id="form1" action="MyTables.html" method="GET">
+
+        <table border="1" width="100%">
+
+            <tr>
+                <td>
+                    <input type="text" id="fName" name="fName" placeholder="שם פרטי" value="">
+                </td>
+                <td>:שם פרטי</td>
+
+                <td>
+                    <input type="text" id="phone" name="phone" placeholder="סלפון נייד" value="">
+                    <select name="phone_prefix" id="phone_prefix">
+                        <option value="050">050</option>
+                        <option value="052" selected>052</option>
+                        <option value="054">054</option>
+                    </select>
+                </td>
+                <td>:טלפון</td>
+            </tr>
+
+
+            <tr>
+                <td>
+                    <input type="text" id="lName" name="lName" placeholder="שם משפחה" value="">
+                </td>
+                <td>:שם משפחה</td>
+
+                <td>
+                    <select name="day" id="day">
+                        <option value="16" selected>16</option>
+                    </select>
+                    <select name="month" id="month">
+                        <option value="10" selected>10</option>
+                    </select>
+                    <select name="year" id="year">
+                        <option value="2025" selected>2025</option>
+                    </select>
+                </td>
+                <td>:תאריך לידה</td>
+            </tr>
+
+
+            <tr>
+                <td>
+                    <input type="text" id="email" name="email" placeholder="Email" value="">
+                </td>
+                <td>:Email</td>
+
+                <td>
+                    זכר <input type="radio" name="gender" id="1" value="male">
+                    <br />
+                    נקבה <input type="radio" name="gender" id="2" value="female" checked>
+                    <br />
+                    Other <input type="radio" name="gender" id="3" value="other">
+                </td>
+                <td>:מגדר</td>
+            </tr>
+
+
+            <tr>
+                <td>
+                    <input type="password" id="password" name="password" placeholder="סיסמא" value="">
+                    <br />
+                    <input type="checkbox" id="showPass" name="showPass" value="show"> Show Password
+                </td>
+                <td>:סיסמא</td>
+
+                <td colspan="2">
+                    <input type="checkbox" id="terms" name="terms" value="agreed">
+                    נא לקריאת תקנון ולאשר את <a href="#">תנאי שימוש</a> באתר
+                </td>
+            </tr>
+
+
+            <tr>
+                <td>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="אימות סיסמא" value="">
+                </td>
+                <td>:אימות סיסמא</td>
+
+                <td colspan="2" align="center">
+                    <input type="submit" id="submit" value="Submit" />
+                </td>
+            </tr>
+        </table>
+
+    </form>
+
+</body>
+</html>
