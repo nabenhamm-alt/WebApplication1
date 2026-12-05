@@ -1,0 +1,78 @@
+﻿
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>אלבום הרכבים</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: #eeeeee;
+        }
+
+        img {
+            width: 600px;
+            height: 400px;
+            object-fit: contain;
+            background-color: black;
+        }
+
+        button {
+            margin: 10px;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>אלבום הרכבים</h1>
+
+    <button onclick="previousPhoto()">הקודם</button>
+    <button onclick="nextPhoto()">הבא</button>
+
+    <br><br>
+
+    <img id="photoDisplay"
+         src="../images/myBike1.jpg"
+         alt="תמונת רכב">
+
+    <p id="photoCounter">תמונה 1 מתוך 3</p>
+
+    <script>
+        var currentPhoto = 1;
+
+        function nextPhoto() {
+            currentPhoto = currentPhoto + 1;
+
+            if (currentPhoto > 3) {
+                currentPhoto = 1;
+            }
+
+            document.getElementById("photoDisplay").src =
+                "../images/myBike" + currentPhoto + ".jpg";
+
+            document.getElementById("photoCounter").innerHTML =
+                "תמונה " + currentPhoto + " מתוך 3";
+        }
+
+        function previousPhoto() {
+            currentPhoto = currentPhoto - 1;
+
+            if (currentPhoto < 1) {
+                currentPhoto = 3;
+            }
+
+            document.getElementById("photoDisplay").src =
+                "../images/myBike" + currentPhoto + ".jpg";
+
+            document.getElementById("photoCounter").innerHTML =
+                "תמונה " + currentPhoto + " מתוך 3";
+        }
+    </script>
+
+</body>
+</html>
