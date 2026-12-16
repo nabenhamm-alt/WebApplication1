@@ -1,78 +1,32 @@
-﻿
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <title>אלבום הרכבים</title>
-
-    <style>
-        body {
-            text-align: center;
-            font-family: Arial;
-            background-color: #eeeeee;
-        }
-
-        img {
-            width: 600px;
-            height: 400px;
-            object-fit: contain;
-            background-color: black;
-        }
-
-        button {
-            margin: 10px;
-            padding: 8px 15px;
-            cursor: pointer;
-        }
-    </style>
-</head>
-
-<body>
-
-    <h1>אלבום הרכבים</h1>
-
-    <button onclick="previousPhoto()">הקודם</button>
-    <button onclick="nextPhoto()">הבא</button>
-
-    <br><br>
-
-    <img id="photoDisplay"
-         src="../photos/car1.jpg"
-         alt="תמונת רכב">
-
-    <p id="photoCounter">תמונה 1 מתוך 3</p>
-
-    <script>
-        var currentPhoto = 1;
-
-        function nextPhoto() {
-            currentPhoto = currentPhoto + 1;
-
-            if (currentPhoto > 3) {
-                currentPhoto = 1;
+    <meta charset="utf-8" />
+    <title>אלבום המכוניות</title>
+    <script type="text/javascript">
+        var currentCar = 1;
+        var totalCars = 3;
+        function Next() {
+            currentCar++;
+            if (currentCar > totalCars) {
+                currentCar = 1;
             }
-
-            document.getElementById("photoDisplay").src =
-                "../photos/car2" + currentPhoto + ".jpg";
-
-            document.getElementById("photoCounter").innerHTML =
-                "תמונה " + currentPhoto + " מתוך 3";
+            document.getElementById("car").src = "../photos/car" + currentCar + (currentCar == 1 ? ".webp" : ".jpeg");
         }
-
-        function previousPhoto() {
-            currentPhoto = currentPhoto - 1;
-
-            if (currentPhoto < 1) {
-                currentPhoto = 3;
+        function Prev() {
+            currentCar--;
+            if (currentCar < 1) {
+                currentCar = totalCars;
             }
-
-            document.getElementById("photoDisplay").src =
-                "../photos/car3" + currentPhoto + ".jpg";
-
-            document.getElementById("photoCounter").innerHTML =
-                "תמונה " + currentPhoto + " מתוך 3";
+            document.getElementById("car").src = "../photos/car" + currentCar + (currentCar == 1 ? ".webp" : ".jpeg");
         }
     </script>
-
+</head>
+<body style="text-align:center">
+    <h1>אלבום המכוניות</h1>
+    <a href="#" onclick="Prev()">הקודם</a> |
+    <a href="#" onclick="Next()">הבא</a>
+    <br /><br />
+    <img id="car" src="../photos/car1.webp" alt="car" style="width:800px;" />
 </body>
 </html>
