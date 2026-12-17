@@ -2,9 +2,9 @@
 <html>
 <head>
     <meta charset="utf-8" />
-    <title>SignUp</title>
+    <title>Registration</title>
 
-    <script src="../js/validation.js"></script>
+    <script src="../js/Validation.js"></script>
 </head>
 <body>
     <table border="1" style="width:100%" cellpadding="15">
@@ -34,10 +34,10 @@
                         <tr>
                             <td align="right"><h3>טלפון:</h3></td>
                             <td>
-                                <input type="text" name="uMobile" id="uMobile" placeholder="טלפון נייד" />
+                                <input type="text" name="uMobile" id="uMobile" placeholder="טלפון נייד" onchange="mobileOK()" />
                                 <select id="mPhonePref" name="mPhonePref" style="padding:3px"></select>
                             </td>
-                            <td id="phone_error" style="color:red"></td>
+                            <td id="phone_error" style="color:red; border-color:gray"></td>
                         </tr>
                         <tr>
                             <td align="right"><h3>תאריך לידה:</h3></td>
@@ -46,7 +46,7 @@
                                 <select id="month" name="month" onchange="dayInitilize()"></select>
                                 <select id="year" name="year" onchange="dayInitilize()"></select>
                             </td>
-                            <td id="day_error" style="color:red"></td>
+                            <td id="day_error" style="color:red; border-color:gray"></td>
                         </tr>
                         <tr>
                             <td align="right"><h3>מגדר:</h3></td>
@@ -73,32 +73,32 @@
                     <table border="1" cellpadding="10" align="right" dir="rtl">
                         <tr>
                             <td align="right"><h3>שם פרטי:</h3></td>
-                            <td><input type="text" name="fName" id="fName" placeholder="שם פרטי" /></td>
-                            <td id="fName_error" style="color:red"></td>
+                            <td><input type="text" name="fName" id="fName" placeholder="שם פרטי" onchange="fnameOK()" /></td>
+                            <td id="fName_error" style="color:red; border-color:gray"></td>
                         </tr>
                         <tr>
                             <td align="right"><h3>שם משפחה:</h3></td>
-                            <td><input type="text" name="lName" id="lName" placeholder="שם משפחה" /></td>
-                            <td id="lName_error" style="color:red"></td>
+                            <td><input type="text" name="lName" id="lName" placeholder="שם משפחה" onchange="lnameOK()" /></td>
+                            <td id="lName_error" style="color:red; border-color:gray"></td>
                         </tr>
                         <tr>
                             <td align="right"><h3>Email:</h3></td>
-                            <td><input type="text" name="uEmail" id="uEmail" placeholder="Email" /></td>
-                            <td id="email_error" style="color:red"></td>
+                            <td><input type="text" name="uEmail" id="uEmail" placeholder="Email" onchange="emailOK()" /></td>
+                            <td id="email_error" style="color:red; border-color:gray"></td>
                         </tr>
                         <tr>
                             <td align="right"><h3>סיסמא:</h3></td>
                             <td>
-                                <input type="password" name="uPass" id="uPass" placeholder="סיסמא" />
+                                <input type="password" name="uPass" id="uPass" placeholder="סיסמא" onchange="upassOK()" />
                                 <br />
                                 <input type="checkbox" id="checkboxID" onclick="showPassword()" /> show password
                             </td>
-                            <td id="password_error" style="color:red"></td>
+                            <td id="password_error" style="color:red; border-color:gray"></td>
                         </tr>
                         <tr>
                             <td align="right"><h3>אימות סיסמא:</h3></td>
-                            <td><input type="password" name="confirmPassword" id="confirmPassword" placeholder="אימות סיסמא" /></td>
-                            <td id="confirmPassword_error" style="color:red"></td>
+                            <td><input type="password" name="confirmPassword" id="confirmPassword" placeholder="אימות סיסמא" onchange="confirmPassOK()" /></td>
+                            <td id="confirmPassword_error" style="color:red; border-color:gray"></td>
                         </tr>
                     </table>
                 </td>
