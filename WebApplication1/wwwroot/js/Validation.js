@@ -236,6 +236,15 @@ function mobileOK() {
         phone_error.innerHTML = "*7 ספרות בלבד";
         return false;
     }
+
+    for (var i = 0; i < uMobile.value.length; i++) {
+        var c = uMobile.value[i];
+        if (!(c >= '0' && c <= '9')) {
+            uMobile.style.borderColor = "red";
+            phone_error.innerHTML = "*ספרות בלבד";
+            return false;
+        }
+    }
     return true;
 }
 
