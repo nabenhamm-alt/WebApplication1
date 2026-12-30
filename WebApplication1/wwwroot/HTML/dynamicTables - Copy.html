@@ -1,0 +1,26 @@
+﻿
+<!DOCTYPE html>
+<html dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <title>Dynamic Tables</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var fName = window.prompt("הכנס שם פרטי");
+        var lName = window.prompt("הכנס שם משפחה");
+        var userAge = window.prompt("הכנס גיל");
+        var userCity = window.prompt("הכנס מקום מגורים");
+
+        document.write("<table border='2'>");
+        document.write("<table border='2' style='margin:auto; font-size:30px; text-align:center;'>");
+        document.write("<tr>");
+        document.write("<td style='background-color:yellow'>" + fName + "</td>");
+        document.write("<td style='background-color:pink'>" + lName + "</td>");
+        document.write("<td style='background-color:lightblue'>" + userAge + "</td>");
+        document.write("<td style='background-color:lightgreen'>" + userCity + "</td>");
+        document.write("</tr>");
+        document.write("</table>");
+    </script>
+</body>
+</html>
